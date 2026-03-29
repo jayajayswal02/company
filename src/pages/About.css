@@ -1,0 +1,390 @@
+.about {
+  width: 100%;
+}
+
+/* Page Header */
+.page-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-header h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.page-header p {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Mission & Vision */
+.mission-vision {
+  max-width: 1200px;
+  margin: -60px auto 100px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.mission-card,
+.vision-card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  position: relative;
+  animation: fadeInUp 0.6s ease;
+}
+
+.mission-card h2,
+.vision-card h2 {
+  font-size: 1.8rem;
+  color: #667eea;
+  margin-bottom: 20px;
+}
+
+.mission-card p,
+.vision-card p {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* History Timeline */
+.history {
+  padding: 100px 20px;
+  background: #f8f9fa;
+}
+
+.history h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 80px;
+  color: #333;
+}
+
+.timeline {
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 3px;
+  height: 100%;
+  background: linear-gradient(180deg, #667eea 0%, #764ba2 100%);
+}
+
+.timeline-item {
+  margin-bottom: 50px;
+  position: relative;
+  text-align: center;
+}
+
+.timeline-item:nth-child(even) {
+  text-align: right;
+  margin-left: 0;
+}
+
+.timeline-item:nth-child(odd) {
+  text-align: left;
+  margin-left: 0;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+}
+
+.timeline-item h3 {
+  margin-top: 60px;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.timeline-item p {
+  color: #666;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+/* Values Section */
+.values {
+  padding: 100px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.values h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 60px;
+  color: #333;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.value-card {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.value-card:hover {
+  transform: translateY(-10px);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.value-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.value-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.value-card:hover h3 {
+  color: white;
+}
+
+.value-card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.value-card:hover p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Achievements Section */
+.achievements {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 100px 20px;
+  margin-top: 60px;
+}
+
+.achievements h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.achievements-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.achievement {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 40px 30px;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
+}
+
+.achievement:hover {
+  transform: translateY(-10px);
+  background: rgba(255, 255, 255, 0.15);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.achievement h3 {
+  font-size: 2.5rem;
+  color: #ffd700;
+  margin-bottom: 10px;
+}
+
+.achievement p {
+  font-size: 1.1rem;
+}
+
+/* Why Choose Section */
+.why-choose {
+  padding: 100px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #f8f9fa;
+  margin-top: 60px;
+  border-radius: 10px;
+}
+
+.why-choose h2 {
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 60px;
+  color: #333;
+}
+
+.reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+}
+
+.reason {
+  padding: 30px;
+  background: white;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+  transition: all 0.3s ease;
+}
+
+.reason:hover {
+  transform: translateX(10px);
+  box-shadow: 0 10px 25px rgba(102, 126, 234, 0.15);
+}
+
+.reason h3 {
+  color: #667eea;
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.reason p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .page-header h1 {
+    font-size: 2rem;
+  }
+
+  .page-header p {
+    font-size: 1rem;
+  }
+
+  .mission-vision {
+    grid-template-columns: 1fr;
+    margin: -40px 0 60px;
+  }
+
+  .values h2,
+  .achievements h2,
+  .why-choose h2 {
+    font-size: 2rem;
+  }
+
+  .timeline::before {
+    left: 30px;
+  }
+
+  .timeline-marker {
+    left: 30px;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 80px;
+    font-size: 1.2rem;
+  }
+
+  .timeline-item {
+    text-align: left !important;
+    padding-left: 130px;
+    margin-bottom: 40px;
+  }
+
+  .timeline-item h3 {
+    margin-top: 0;
+    text-align: left;
+  }
+
+  .timeline-item p {
+    text-align: left;
+  }
+
+  .values-grid,
+  .achievements-grid,
+  .reasons-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-choose {
+    padding: 60px 20px;
+    margin: 40px 0;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .page-header {
+    padding: 40px 15px;
+    min-height: 200px;
+  }
+
+  .page-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .mission-card,
+  .vision-card {
+    padding: 20px;
+  }
+
+  .value-card,
+  .reason {
+    padding: 20px;
+  }
+
+  .achievement {
+    padding: 30px 20px;
+  }
+
+  .achievement h3 {
+    font-size: 2rem;
+  }
+}
